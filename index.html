@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Confession</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ffdde1, #ee9ca7);
+        }
+
+        /* ENTER SCREEN */
+        #enterScreen {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        #enterBtn {
+            padding: 15px 40px;
+            font-size: 20px;
+            background-color: #ff4d88;
+            border: none;
+            border-radius: 30px;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #enterBtn:hover {
+            background-color: #e6005c;
+            transform: scale(1.1);
+        }
+
+        /* MAIN CONTENT */
+        #mainContent {
+            display: none;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #b30059;
+            font-size: 40px;
+        }
+
+        .gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 15px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        .poem {
+            margin-top: 30px;
+            font-size: 20px;
+            background: rgba(255,255,255,0.8);
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENTER SCREEN -->
+    <div id="enterScreen">
+        <h1>💌 Please Enter 💌</h1>
+        <button id="enterBtn" onclick="enterSite()">Enter</button>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="mainContent">
+        <h1>💖 A Little Confession 💖</h1>
+
+        <div class="gallery">
+            <img src="ganda.jpg">
+            <img src="pintas.jpg">
+            <img src="beauty.jpg">
+            <img src="pangit.jpg">
+            <img src="nagalas.jpg">
+        </div>
+
+        <div class="poem">
+            <p>
+            I just want you to know I really appreciate having you in my life.
+            You make things lighter and easier without even trying.
+            I’m grateful for you, and I hope you always remember that.
+            </p>
+
+            <br>
+
+            <p>
+            In quiet moments, you are my peace,
+            In heavy days, you are my ease.
+            A gentle light, a steady glow,
+            More than you think, I hope you know.
+
+            If ever doubts begin to start,
+            Remember this comes from my heart —
+            You matter more than words can show,
+            And I just thought you deserved to know.
+            </p>
+        </div>
+    </div>
+
+    <!-- MUSIC -->
+    <audio id="bgMusic" loop>
+        <source src="mundo.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function enterSite() {
+            document.getElementById("enterScreen").style.display = "none";
+            document.getElementById("mainContent").style.display = "block";
+
+            var music = document.getElementById("bgMusic");
+            music.play();
+        }
+    </script>
+
+</body>
+</html>
